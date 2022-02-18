@@ -2,6 +2,7 @@
 
 **DScheduler ©** is the solution to all these problems and much more. Its main features are:
 * Fully configurable in Dynamics 365
+* Executes Dynamics workflows and PowerApps Flows
 * Multiple scheduling frequencies (minutes, hours, days, weeks, months, years)
 * Execution can be further filtered by business days and working hours
 * Underlying architecture based on Azure orchestrations
