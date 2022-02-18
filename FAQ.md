@@ -1,0 +1,15 @@
+_**Will DScheduler run a Flow that is not associated with an entity?**_
+
+Yes. Please refer to the Tips & Tricks section for more information.
+
+_**Is there a limit in the number of users who can use DScheduler?**_
+
+No. The licenses offered are per organization.
+
+_**I would like to try before I buy. Do you offer a trial period?**_
+
+Yes. DScheduler comes with a 1-month trial period.
+
+_**How is DScheduler installed?**_
+
+The installation package consists of 2 managed solutions and 1 CLI script.
