@@ -13,3 +13,7 @@ Yes. DScheduler comes with a 1-month trial period.
 _**How is DScheduler installed?**_
 
 The installation package consists of 2 managed solutions and 1 CLI script.
+
+_**How secure is DScheduler?**_
+
+DScheduler works on top of the security model provided by Office 365 and Azure. Donostek LLC does not keep your credentials or financial information.
