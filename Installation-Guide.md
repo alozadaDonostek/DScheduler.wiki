@@ -4,5 +4,6 @@ Once you provide us with your Dynamics 365 organization id, we'll provide the li
 Edit the provided CLI script with your organization-specific information and the parameters provided by Donostek LLC. Note: These parameters will only work for your organization.
 ### Step 3
 On your Azure portal (portal.azure.com), open the power shell console.
-![image](https://user-images.githubusercontent.com/54570193/157162816-5a571787-8b0f-4099-beda-089ffc992715.png)
+![image](https://user-images.githubusercontent.com/54570193/157162933-400da6e9-57b7-4457-8bee-57d93b9abede.png)
+
 
