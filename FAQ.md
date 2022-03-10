@@ -18,6 +18,6 @@ _**How secure is DScheduler?**_
 
 DScheduler works on top of the security model provided by Office 365 and Azure. Donostek LLC does not keep your credentials or financial information.
 
-_** Can you help me create an application user? **_
+_**Can you help me create an application user?**_ 
 
 Here's a good source of information from Microsoft: https://docs.microsoft.com/en-us/power-platform/admin/manage-application-users#create-an-application-user
