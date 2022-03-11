@@ -24,7 +24,7 @@ First, get the URL for the Azure function named **WorkflowScheduler**
 
 Open the plugin named **DScheduler WebHook**, then edit the URL and Key Values:
 
-Step 9
+### Step 9
 While in Dynamics 365, make sure that you add the entity **WorkflowScheduler** to your MDA of choice.
 
 
