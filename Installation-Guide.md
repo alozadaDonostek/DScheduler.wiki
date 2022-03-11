@@ -3,7 +3,7 @@ Once you provide us with your Dynamics 365 organization id, we'll provide the li
 ### Step 2
 Edit the provided CLI script with your organization-specific information and the parameters provided by Donostek LLC. Note: These parameters will only work for your organization. Refer to the attached readme.txt for further instructions.
 ### Step 3
-On your Azure portal (portal.azure.com), open the power shell console.
+On your Azure portal (portal.azure.com), open the PowerShell console.
 ![image](https://user-images.githubusercontent.com/54570193/157162933-400da6e9-57b7-4457-8bee-57d93b9abede.png)
 ### Step 4
 Upload the files with extensions ps1 and zip from the folders Installation Scripts and ZipFiles respectively.
