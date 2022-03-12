@@ -25,7 +25,8 @@ First, get the URL for the Azure function named **WorkflowScheduler**
 
 Open the plugin named **DScheduler WebHook**, then edit the URL and Key Values. Remember, the previous step will provide a URL using the following format:
 
-`A``https://<Your Company Name>workflowscheduler.azurewebsites.net/api/WorkflowScheduler`?code=`B``<Key Value>`
+`https://<Your Company Name>workflowscheduler.azurewebsites.net/api/WorkflowScheduler`?code=`<Key Value>`
+We just need to paste the highlighted parts.
 
 ![image](https://user-images.githubusercontent.com/54570193/157998537-89ad555d-5cc2-441a-b900-2253ac7b523e.png)
 
