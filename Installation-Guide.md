@@ -19,10 +19,16 @@ In Dynamics 365 while logged in as a System Administrator, import the 4 provided
 1. WokflowSchedulerBase_1_0_19_managed.zip
 1. WorkflowSchedulerWebhook_1_0_2_managed.zip
 ### Step 7
-Use the plugin registration tool or XrmToolbox to customize the webhook. Make sure you login as a System Administrator.
+Use the plugin registration tool or XrmToolbox to customize the webhook. Make sure you log in as a System Administrator.
 First, get the URL for the Azure function named **WorkflowScheduler**
+![image](https://user-images.githubusercontent.com/54570193/157998302-805a086e-3662-4da1-a6db-2b0e7fad1e49.png)
 
-Open the plugin named **DScheduler WebHook**, then edit the URL and Key Values:
+Open the plugin named **DScheduler WebHook**, then edit the URL and Key Values. Remember, the previous step will provide a URL using the following format:
+https://<Your Company Name>workflowscheduler.azurewebsites.net/api/WorkflowScheduler?code=<Key Value>
+`<span>Here</span>`
+
+![image](https://user-images.githubusercontent.com/54570193/157998537-89ad555d-5cc2-441a-b900-2253ac7b523e.png)
+
 
 ### Step 8
 While in Dynamics 365, make sure that you add the entity **WorkflowScheduler** to your MDA of choice.
