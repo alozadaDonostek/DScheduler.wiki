@@ -10,7 +10,7 @@ Upload the files with extensions ps1 and zip from the folders Installation Scrip
 ### Step 5
 Run the provided PowerShell script (./DScheduler_All_Functions.ps1)
 
-The installation process should take about 10 minutes. Don't exit your PowerShell console until you see this in the screen:
+The installation process should take about 10 minutes. Don't exit your PowerShell console until you see this on the screen:
 ![image](https://user-images.githubusercontent.com/54570193/157814397-40858537-03d7-444b-a60b-bdd008673ab8.png)
 ### Step 6
 In Dynamics 365 while logged in as a System Administrator, import the 4 provided solutions in the following order: 
