@@ -19,7 +19,7 @@ The installation process should take about 10 minutes. Don't exit your PowerShel
 In Dynamics 365 while logged in as a **System Administrator**, import the 4 provided solutions in the following order: 
 1. HoudiniMetaData_Managed.zip
 1. TimePickerPCF_1_0_0_7_managed.zip
-1. WokflowSchedulerBase_1_0_19_managed.zip
+1. WokflowSchedulerBase_1_0_21_managed.zip
 1. WorkflowSchedulerWebhook_1_0_2_managed.zip
 ### Step 7
 Use the plugin registration tool or XrmToolbox to customize the webhook. Make sure you log in as a System Administrator.
