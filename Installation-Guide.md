@@ -30,7 +30,7 @@ Open the plugin named **DScheduler WebHook**, then edit the URL and Key Values. 
 
 `https://<Your Company Name>workflowscheduler.azurewebsites.net/api/WorkflowScheduler`?code=`<Key Value>`
 
-We just need to paste the highlighted parts.
+We just need to paste the highlighted parts in the corresponding boxes.
 
 ![image](https://user-images.githubusercontent.com/54570193/157998537-89ad555d-5cc2-441a-b900-2253ac7b523e.png)
 
