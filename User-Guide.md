@@ -1,0 +1,50 @@
+DScheduler © is a powerful tool that enables you to schedule both classic Dynamics 365 workflows and Microsoft PowerApps Flows with ease. Classic workflows are always related to an entity record, while Flows can either be associated with a record or stand-alone. With DScheduler ©, you can easily configure and monitor your schedules with just a few clicks. Here are some specific details on how to get started with configuring and monitoring your schedules using DScheduler ©.
+## Classic Workflows
+Here are the steps to schedule a classic workflow:
+1.	Select **Classic Workflow** from the Mode dropdown
+
+![Mode](https://user-images.githubusercontent.com/54570193/236708850-1bcffb54-9009-48c8-abf0-034dfb386b2d.PNG)
+
+2.	Pick the entity associated with your workflow 
+
+ ![Entity](https://user-images.githubusercontent.com/54570193/236708866-f849ee55-26e0-4daa-ac0c-d72745b96fda.PNG)
+
+3.	The warnings that appear after you select an entity are normal. They will disappear when you fill out the referred boxes
+ 
+4.	Select the view that filters the records that you want to execute your workflow on
+ 
+5.	Choose the workflow to schedule. Notice that only the workflows associated with the selected entity will be displayed
+ 
+6.	Select the frequency at which you want your workflow to execute
+ 
+7.	The field **Frequency Multiplier** is an optional one. It defaults to 1; however, if you need a different frequency, you can select an integer value greater than 1. For example, in the following image, your workflow would run every 6 hours
+ 
+8.	The next two optional fields will tell DScheduler © to run only during a range of hours during the day, for example, office hours
+ 
+ 
+9.	The **Exclude Holidays** field will work in conjunction with Dynamics 365 Business Closures’ calendar. If you have configured for example the list of holidays for your business, and you select **Yes** in this field, then your workflow will not run on any of the configured holidays and weekends
+ 
+10.	The Next Execution field indicates when will your workflow run next. Make sure that on the creation of your schedule, you select a timestamp in the future (a minimum of 5 minutes lead time is recommended). This field will automatically be updated with every execution. 
+To recap, after all the select fields in this example, the workflow **TEST ORDER** will run for all **Orders** found in the view **Non Cancelled Orders**, every hour, every weekday from 8:00 AM to 6:00 PM
+ 
+11.	Finally, the last 2 optional fields **Valid From** and **Valid Until** will allow you to determine a time range when DScheduler © will run your workflow. If left empty, the workflows will always run at the configured time. On the other hand, if you enter a time range, DScheduler © won’t run your workflow outside that range. This is particularly useful if you want to **retire** a schedule but want to keep it for historical purposes
+ 
+## Unbound Modern Flows
+When you select Unbound Modern Flow, you have fewer options to fill out
+ 
+Besides the mandatory name, you must be aware that DSCheduler © has some requirements for your flows. First that they are triggered via HTTP request and they carry an empty payload. Notice that your flow must be included in a solution so that Dynamics 365 can see it.
+ 
+On the Workflow Scheduler form, you will need to search for your flow by filtering only **Active Modern Flows** (under Advanced Lookup):
+ 
+Once your flow has been selected, you will need to copy and paste the flow’s URL onto the field **Flow URL**:
+ 
+
+The configuration steps after you select the **Flow URL** are identical to those for **Classic Workflows**.
+## Bound Modern Flow
+When you select Bound Modern Flow you will have to select an entity and a view similar to that of Classic Workflows. In this case, the selected flow will run once per record matched in the selected view. Your flow again will need to be triggered via HTTP request and the payload will need to include the logical name of the primary key for the selected entity. In the following example, your unbound flow runs for Leads:
+ 
+In Dynamics 365, your schedule should look somewhat like this:
+ 
+The configuration steps after you select the **Flow URL** are identical to those for **Classic Workflows**.
+
+
