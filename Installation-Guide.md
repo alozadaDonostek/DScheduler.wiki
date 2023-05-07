@@ -44,7 +44,7 @@ After the webhook info has been entered, we need to create two steps, one for th
 
 
 ### Step 8
-While in Dynamics 365, make sure that you add the entity **WorkflowScheduler** to your MDA of choice.
+While in Dynamics 365, make sure that you add the entity **WorkflowScheduler** to your MDA of choice and/or sitemap.
 
 
 
