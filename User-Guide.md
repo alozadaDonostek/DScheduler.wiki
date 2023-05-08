@@ -11,16 +11,28 @@ Here are the steps to schedule a classic workflow:
 
 3.	The warnings that appear after you select an entity are normal. They will disappear when you fill out the referred boxes
  
+![NormalWarning](https://user-images.githubusercontent.com/54570193/236708918-353eddca-2867-41e7-b13c-5a10ed378f3b.PNG)
+
 4.	Select the view that filters the records that you want to execute your workflow on
- 
+
+![Views](https://user-images.githubusercontent.com/54570193/236708939-286d8773-c350-4589-89ee-5624f6b26370.PNG) 
+
 5.	Choose the workflow to schedule. Notice that only the workflows associated with the selected entity will be displayed
+
+![Workflow](https://user-images.githubusercontent.com/54570193/236708991-e3bc7810-bf89-40f4-a284-f676261bfdb2.PNG)
  
 6.	Select the frequency at which you want your workflow to execute
  
+![Frequency](https://user-images.githubusercontent.com/54570193/236709005-52591a3d-ead9-456b-aa92-c79754007234.PNG)
+
 7.	The field **Frequency Multiplier** is an optional one. It defaults to 1; however, if you need a different frequency, you can select an integer value greater than 1. For example, in the following image, your workflow would run every 6 hours
+
+![Multiplier](https://user-images.githubusercontent.com/54570193/236709032-df65cd72-900f-47f4-a394-ae4e3f67abd2.png)
  
 8.	The next two optional fields will tell DScheduler © to run only during a range of hours during the day, for example, office hours
- 
+
+![StartHour](https://user-images.githubusercontent.com/54570193/236709058-73e51ad9-ec0d-4770-8ef8-9a72ceadca06.PNG)
+![EndHour](https://user-images.githubusercontent.com/54570193/236709059-118d5dc9-71cb-498f-8b92-7e49da8cee8d.PNG)
  
 9.	The **Exclude Holidays** field will work in conjunction with Dynamics 365 Business Closures’ calendar. If you have configured for example the list of holidays for your business, and you select **Yes** in this field, then your workflow will not run on any of the configured holidays and weekends
  
