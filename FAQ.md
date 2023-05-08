@@ -21,3 +21,7 @@ DScheduler works on top of the security model provided by Office 365 and Azure. 
 _**Can you help me create an application user?**_ 
 
 Here's a good source of information from Microsoft: https://docs.microsoft.com/en-us/power-platform/admin/manage-application-users#create-an-application-user
+
+_**Is DScheduler timezone aware?**_
+
+Yes. DScheduler will use the timezone of the user that creates the **Workflow Schedule** record.
