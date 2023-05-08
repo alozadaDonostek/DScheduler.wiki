@@ -69,7 +69,7 @@ The configuration steps after you select the **Flow URL** are identical to those
 ## Bound Modern Flow
 When you select Bound Modern Flow you will have to select an entity and a view similar to that of Classic Workflows. In this case, the selected flow will run once per record matched in the selected view. Your flow again will need to be triggered via HTTP request and the payload will need to include the logical name of the primary key for the selected entity. In the following example, your unbound flow runs for Leads:
 
-![BoundFlow](https://user-images.githubusercontent.com/54570193/236709207-091f0ae6-0471-4691-ac01-657a48d49a8c.PNG)
+![BoundFlow](https://user-images.githubusercontent.com/54570193/236739802-638dc2f9-df29-4e32-8c3c-5612a73672ba.PNG)
  
 In Dynamics 365, your schedule should look somewhat like this:
  
