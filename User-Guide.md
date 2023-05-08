@@ -77,4 +77,14 @@ In Dynamics 365, your schedule should look somewhat like this:
 
 The configuration steps after you select the **Flow URL** are identical to those for **Classic Workflows**.
 
+## Monitoring
+One of the nice features of DScheduler © is that it offers a condensed view of all your schedules and it even includes an icon that indicates the health of your schedules. All this is included in the **Active Workflow Schedules** view which you could include in a dashboard or sitemap.
 
+![ListView](https://user-images.githubusercontent.com/54570193/236712361-770eba6c-912a-439e-a4cb-597c31a6cc81.PNG)
+
+## Troubleshooting
+In the event that a workflow/flow fails to run, there are a few places that you can look at:
+
+![BackgroudProcesses](https://user-images.githubusercontent.com/54570193/236712398-582eb62e-44d1-42ec-baa2-b37912fe0fb5.PNG)
+
+If that doesn’t show a clear reason for such failure, you can review the Monitor sector for any of the 3 Azure Functions that are used by DScheduler ©. For more information, please refer to the following [Azure Function Monitoring](https://learn.microsoft.com/en-us/azure/azure-functions/functions-monitoring).
