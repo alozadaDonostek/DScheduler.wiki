@@ -87,6 +87,6 @@ In the event that a workflow/flow fails to run, there are a few places that you 
 
 ![BackgroudProcesses](https://user-images.githubusercontent.com/54570193/236712398-582eb62e-44d1-42ec-baa2-b37912fe0fb5.PNG)
 
-If that doesn’t show a clear reason for such failure, you can review the Monitor sector for any of the 3 Azure Functions that are used by DScheduler ©. For more information, please refer to the following [Azure Function Monitoring](https://learn.microsoft.com/en-us/azure/azure-functions/functions-monitoring).
+If that doesn’t show a clear reason for such failure, you can review the Monitor section for any of the 3 Azure Functions that are used by DScheduler ©. For more information, please refer to the following [Azure Function Monitoring](https://learn.microsoft.com/en-us/azure/azure-functions/functions-monitoring).
 
 In the majority of cases, such failures are due to glitches or interruptions in either Dynamics 365 or Azure. All failed schedules can be restarted by updating the **Next Execution** field to a date-time in the future.
