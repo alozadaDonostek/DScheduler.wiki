@@ -36,27 +36,45 @@ Here are the steps to schedule a classic workflow:
  
 9.	The **Exclude Holidays** field will work in conjunction with Dynamics 365 Business Closures’ calendar. If you have configured for example the list of holidays for your business, and you select **Yes** in this field, then your workflow will not run on any of the configured holidays and weekends
  
+![NoHolidays](https://user-images.githubusercontent.com/54570193/236709092-da83ee3c-aec2-4952-a740-318477802d4e.PNG)
+
 10.	The Next Execution field indicates when will your workflow run next. Make sure that on the creation of your schedule, you select a timestamp in the future (a minimum of 5 minutes lead time is recommended). This field will automatically be updated with every execution. 
 To recap, after all the select fields in this example, the workflow **TEST ORDER** will run for all **Orders** found in the view **Non Cancelled Orders**, every hour, every weekday from 8:00 AM to 6:00 PM
  
+![Timestamp](https://user-images.githubusercontent.com/54570193/236709118-61089ac5-5f7b-430e-a15a-d72ed7c4dddb.PNG)
+
 11.	Finally, the last 2 optional fields **Valid From** and **Valid Until** will allow you to determine a time range when DScheduler © will run your workflow. If left empty, the workflows will always run at the configured time. On the other hand, if you enter a time range, DScheduler © won’t run your workflow outside that range. This is particularly useful if you want to **retire** a schedule but want to keep it for historical purposes
+
  
+![ValidityRange](https://user-images.githubusercontent.com/54570193/236709135-54282a74-ebfb-4f3b-a747-22adb714a639.PNG)
+
 ## Unbound Modern Flows
 When you select Unbound Modern Flow, you have fewer options to fill out
  
+![UnboundFlowSelection](https://user-images.githubusercontent.com/54570193/236709149-7c75e08a-9777-40e4-ac88-18e3f3785788.PNG)
+
 Besides the mandatory name, you must be aware that DSCheduler © has some requirements for your flows. First that they are triggered via HTTP request and they carry an empty payload. Notice that your flow must be included in a solution so that Dynamics 365 can see it.
  
+![SampleUnboundFlow](https://user-images.githubusercontent.com/54570193/236709166-28001f3d-23de-4166-8141-462056e31fde.PNG)
+
 On the Workflow Scheduler form, you will need to search for your flow by filtering only **Active Modern Flows** (under Advanced Lookup):
  
+![ModernFlowFilter](https://user-images.githubusercontent.com/54570193/236709173-434c6e00-730b-432c-8e3e-558dc844fed4.PNG)
+
 Once your flow has been selected, you will need to copy and paste the flow’s URL onto the field **Flow URL**:
  
+![UnboundedFlow](https://user-images.githubusercontent.com/54570193/236709178-31654a9b-c29a-4aa4-831e-0bc2724e4a42.PNG)
 
 The configuration steps after you select the **Flow URL** are identical to those for **Classic Workflows**.
 ## Bound Modern Flow
 When you select Bound Modern Flow you will have to select an entity and a view similar to that of Classic Workflows. In this case, the selected flow will run once per record matched in the selected view. Your flow again will need to be triggered via HTTP request and the payload will need to include the logical name of the primary key for the selected entity. In the following example, your unbound flow runs for Leads:
+
+![BoundFlow](https://user-images.githubusercontent.com/54570193/236709207-091f0ae6-0471-4691-ac01-657a48d49a8c.PNG)
  
 In Dynamics 365, your schedule should look somewhat like this:
  
+![oundFlow](https://user-images.githubusercontent.com/54570193/236709237-52df4c7a-c550-4e80-87a6-fd2d35896c90.PNG)
+
 The configuration steps after you select the **Flow URL** are identical to those for **Classic Workflows**.
 
 
