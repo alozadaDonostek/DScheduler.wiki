@@ -1,6 +1,6 @@
 _**Will DScheduler run a Flow that is not associated with an entity?**_
 
-Yes. Please refer to the **User Guide** for more information.
+Yes. Please refer to the **[User Guide](https://github.com/alozadaDonostek/DScheduler/wiki/User-Guide)** for more information.
 
 _**Is there a limit in the number of users who can use DScheduler?**_
 
