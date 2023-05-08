@@ -4,7 +4,7 @@ Yes. Please refer to the Wiki for more information.
 
 _**Is there a limit in the number of users who can use DScheduler?**_
 
-No. The licenses offered are per organization.
+No. The licenses offered are per organization (tenant).
 
 _**I would like to try before I buy. Do you offer a trial period?**_
 
