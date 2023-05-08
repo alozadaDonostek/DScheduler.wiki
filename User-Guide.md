@@ -27,7 +27,7 @@ Here are the steps to schedule a classic workflow:
 
 7.	The field **Frequency Multiplier** is an optional one. It defaults to 1; however, if you need a different frequency, you can select an integer value greater than 1. For example, in the following image, your workflow would run every 6 hours
 
-![Multiplier](https://user-images.githubusercontent.com/54570193/236709032-df65cd72-900f-47f4-a394-ae4e3f67abd2.png)
+![Multiplier](https://user-images.githubusercontent.com/54570193/236738321-30e22e80-cc60-47fc-b3ed-e93a1101a0c0.png)
  
 8.	The next two optional fields will tell DScheduler © to run only during a range of hours during the day, for example, office hours
 
