@@ -63,7 +63,7 @@ On the Workflow Scheduler form, you will need to search for your flow by filteri
 
 Once your flow has been selected, you will need to copy and paste the flow’s URL onto the field **Flow URL**:
  
-![UnboundedFlow](https://user-images.githubusercontent.com/54570193/236709178-31654a9b-c29a-4aa4-831e-0bc2724e4a42.PNG)
+![UnboundedFlow](https://user-images.githubusercontent.com/54570193/236740915-f5a28343-84e3-4126-9089-7507148ef38d.PNG)
 
 The configuration steps after you select the **Flow URL** are identical to those for **Classic Workflows**.
 ## Bound Modern Flow
