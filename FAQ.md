@@ -12,7 +12,7 @@ Yes. DScheduler comes with a 1-month trial period.
 
 _**How is DScheduler installed?**_
 
-The installation package consists of 2 managed solutions and 1 CLI script.
+The installation package consists of several managed solutions and 1 CLI script.
 
 _**How secure is DScheduler?**_
 
