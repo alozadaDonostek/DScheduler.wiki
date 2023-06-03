@@ -87,6 +87,16 @@ In the event that a workflow/flow fails to run, there are a few places that you 
 
 ![BackgroudProcesses](https://user-images.githubusercontent.com/54570193/236712398-582eb62e-44d1-42ec-baa2-b37912fe0fb5.PNG)
 
-If that doesn’t show a clear reason for such failure, you can review the Monitor section for any of the 3 Azure Functions that are used by DScheduler ©. For more information, please refer to the following [Azure Function Monitoring](https://learn.microsoft.com/en-us/azure/azure-functions/functions-monitoring).
+If that doesn’t show a clear reason for such failure, you can review the Monitor section for any of the 3 Azure Functions that are used by DScheduler ©. Use the timestamp of the creation of the failed workflow entry and use this to filter your query in App Insights. Here is an example of such a query:
+
+_traces_
+_| project timestamp, message,operation_Id,  operation_Name, cloud_RoleName_
+_| where cloud_RoleName =~ 'YourCompanyWorkflowSchedulerProcessor' and operation_Name =~ 'Monitor' and timestamp >= datetime('2023-06-02 18:00') and timestamp < datetime('2023-06-02 19:00')_
+_| order by timestamp desc_
+_| take 2000_
+
+The result of this query can be exported to a CSV file, which under column "Message" you will need to look for errors. When a workflow does not execute on time, chances are you will find the string _"State: TimerExpired"_.
+
+For more information, please refer to the following [Azure Function Monitoring](https://learn.microsoft.com/en-us/azure/azure-functions/functions-monitoring).
 
 In the majority of cases, such failures are due to glitches or interruptions in either Dynamics 365 or Azure. All failed schedules can be restarted by updating the **Next Execution** field to a date-time in the future.
