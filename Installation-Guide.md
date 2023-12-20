@@ -30,6 +30,9 @@ Open the plugin named **WorkflowScheduler**, then add the URL for Azure Function
 
 `https://<Your Company Name>workflowscheduler.azurewebsites.net/api/WorkflowScheduler`?code=`<Key Value>`
 
+![image](https://github.com/alozadaDonostek/DScheduler/assets/54570193/f852a94a-ee7b-4149-92f1-c41232d84c56)
+
+
 ### Step 8
 While in Dynamics 365, make sure that you add the entity **WorkflowScheduler** to your MDA of choice and/or sitemap.
 
