@@ -19,29 +19,16 @@ The installation process should take about 10 minutes. Don't exit your PowerShel
 In Dynamics 365 while logged in as a **System Administrator**, import the 4 provided solutions in the following order: 
 1. HoudiniMetaData_Managed.zip
 1. TimePickerPCF_1_0_0_7_managed.zip
-1. WokflowSchedulerBase_1_0_21_managed.zip
-1. WorkflowSchedulerWebhook_1_0_2_managed.zip
+1. WokflowSchedulerBase_1_0_22_managed.zip
+
 ### Step 7
-Use the plugin registration tool or XrmToolbox to customize the webhook. Make sure you log in as a System Administrator.
+Use the plugin registration tool or XrmToolbox to customize the WorkflowScheduler plugin. Make sure you log in as a System Administrator.
 First, get the URL for the Azure function named **WorkflowScheduler**
 ![image](https://user-images.githubusercontent.com/54570193/157998302-805a086e-3662-4da1-a6db-2b0e7fad1e49.png)
 
-Open the plugin named **DScheduler WebHook**, then edit the URL and Key Values. Remember, the previous step will provide a URL using the following format:
+Open the plugin named **WorkflowScheduler**, then add the URL for Azure Function **WorkflowScheduler** to the 'Secure Configuration' of the Post-Operation Create and Post-Operation Update steps. Remember, the previous step will provide a URL using the following format:
 
 `https://<Your Company Name>workflowscheduler.azurewebsites.net/api/WorkflowScheduler`?code=`<Key Value>`
-
-We just need to paste the highlighted parts in the corresponding boxes.
-
-![image](https://user-images.githubusercontent.com/54570193/157998537-89ad555d-5cc2-441a-b900-2253ac7b523e.png)
-
-After the webhook info has been entered, we need to create two steps, one for the **create event** and the other for the **update event**. Please review the following images for guidance:
-
-![image](https://user-images.githubusercontent.com/54570193/157999648-7a224a03-da9b-41a5-87b5-0b72c6948362.png)
-
-![image](https://user-images.githubusercontent.com/54570193/157999667-571eafeb-235f-49d8-b055-3654d28415f8.png)
-
-![image](https://user-images.githubusercontent.com/54570193/157999676-c16d958b-d7f8-42a3-aeb9-1d3cdbf1524a.png)
-
 
 ### Step 8
 While in Dynamics 365, make sure that you add the entity **WorkflowScheduler** to your MDA of choice and/or sitemap.
