@@ -1,5 +1,5 @@
 ### Step 1
-Once you provide us with your Dynamics 365 organization id, we'll enable your organization with the appropriate license and also provide you with a few values specific to your organization for the CLI script to become operational. You can find the organization id in the Settings, Customizations, Developer Resources in Dynamics:
+Once you provide us with your Dynamics 365 organization ID, we'll enable your organization with the appropriate license and also provide you with a few values specific to your organization for the CLI script to become operational. You can find the organization ID under _Settings, Customizations, Developer Resources_ in Dynamics:
 
 ![image](https://user-images.githubusercontent.com/54570193/158003190-6e7e42b7-6753-48a8-91e5-09b592118fa0.png)
 
