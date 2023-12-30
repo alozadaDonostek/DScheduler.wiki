@@ -7,5 +7,6 @@
 * Execution can be further filtered by business days and working hours.
 * Underlying architecture based on Azure orchestrations.
 * The scheduling mechanism won't consume Dynamics API calls.
+* Shows all **DScheduler ©** jobs in one place. Even available on your phone.
 
 **DScheduler ©** is offered as an affordable monthly/yearly subscription per Dynamics organization.
