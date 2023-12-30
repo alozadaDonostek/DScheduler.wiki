@@ -4,7 +4,7 @@ Once you provide us with your Dynamics 365 organization ID, we'll enable your or
 ![image](https://user-images.githubusercontent.com/54570193/158003190-6e7e42b7-6753-48a8-91e5-09b592118fa0.png)
 
 ### Step 2
-Edit the installation CLI script (available here: https://github.com/alozadaDonostek/DScheduler/tree/main/Installation%20Scripts) with your organization-specific information and the parameters provided by **Donostek LLC**. Note: These parameters will **only** work for your organization. Refer to the attached readme.txt for further instructions.
+Edit the installation CLI script (available here: https://github.com/alozadaDonostek/DScheduler/tree/main/Installation%20Scripts) with your organization-specific information and the parameters provided by **Donostek LLC**. Note: These parameters will **only** work for your organization. 
 ### Step 3
 On your Azure portal (portal.azure.com), open the PowerShell console.
 ![image](https://user-images.githubusercontent.com/54570193/157162933-400da6e9-57b7-4457-8bee-57d93b9abede.png)
