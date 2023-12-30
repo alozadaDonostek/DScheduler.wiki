@@ -1,10 +1,10 @@
 ### Step 1
-Once you provide us with your Dynamics 365 organization id, we'll provide the links where to find the installation package. You can find the organization id in the Settings, Customizations, Developer Resources in Dynamics:
+Once you provide us with your Dynamics 365 organization id, we'll enable your organization with the appropriate license and also provide you with a few values specific to your organization for the CLI script to become operational. You can find the organization id in the Settings, Customizations, Developer Resources in Dynamics:
 
 ![image](https://user-images.githubusercontent.com/54570193/158003190-6e7e42b7-6753-48a8-91e5-09b592118fa0.png)
 
 ### Step 2
-Edit the provided CLI script with your organization-specific information and the parameters provided by **Donostek LLC**. Note: These parameters will **only** work for your organization. Refer to the attached readme.txt for further instructions.
+Edit the installation CLI script (available here: https://github.com/alozadaDonostek/DScheduler/tree/main/Installation%20Scripts) with your organization-specific information and the parameters provided by **Donostek LLC**. Note: These parameters will **only** work for your organization. Refer to the attached readme.txt for further instructions.
 ### Step 3
 On your Azure portal (portal.azure.com), open the PowerShell console.
 ![image](https://user-images.githubusercontent.com/54570193/157162933-400da6e9-57b7-4457-8bee-57d93b9abede.png)
