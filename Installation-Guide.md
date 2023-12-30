@@ -4,14 +4,14 @@ Once you provide us with your Dynamics 365 organization ID, we'll enable your or
 ![image](https://user-images.githubusercontent.com/54570193/158003190-6e7e42b7-6753-48a8-91e5-09b592118fa0.png)
 
 ### Step 2
-Edit the installation CLI script (available here: https://github.com/alozadaDonostek/DScheduler/tree/main/Installation%20Scripts) with your organization-specific information and the parameters provided by **Donostek LLC**. Note: These parameters will **only** work for your organization. 
+Edit the installation CLI script (File name: DScheduler_All_Functions.ps1 available here: https://github.com/alozadaDonostek/DScheduler/tree/main/Installation%20Scripts) with your organization-specific information and the parameters provided by **Donostek LLC**. Note: These parameters will **only** work for your organization. You will also need to download all files in the ZIP folder to your local machine.
 ### Step 3
 On your Azure portal (portal.azure.com), open the PowerShell console.
 ![image](https://user-images.githubusercontent.com/54570193/157162933-400da6e9-57b7-4457-8bee-57d93b9abede.png)
 ### Step 4
-Upload the files with extensions ps1 and zip from the folders Installation Scripts and ZipFiles respectively.
+Upload the edited installation script (DScheduler_All_Functions.ps1) and Zip files.
 ### Step 5
-Run the provided PowerShell script (./DScheduler_All_Functions.ps1)
+Run the provided PowerShell script using this syntax: ./DScheduler_All_Functions.ps1
 
 The installation process should take about 10 minutes. Don't exit your PowerShell console until you see this on the screen:
 ![image](https://user-images.githubusercontent.com/54570193/157814397-40858537-03d7-444b-a60b-bdd008673ab8.png)
