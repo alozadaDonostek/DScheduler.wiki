@@ -1,4 +1,4 @@
-# **DScheduler © - Dynamics 365 Workflow and Flow Scheduler**
+# **DScheduler © - Dynamics 365 Workflow and PowerApps Flow Scheduler**
 
 Welcome to **DScheduler ©**, your all-in-one solution for Dynamics 365 workflow and PowerApps Flow scheduling. Overcoming the limitations of previous solutions, **DScheduler ©** is designed to seamlessly integrate with your Dynamics environment, offering unparalleled features to streamline and enhance your workflow management.
 
