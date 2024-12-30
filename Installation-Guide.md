@@ -36,5 +36,7 @@ Open the plugin named **WorkflowScheduler**, then add the URL for Azure Function
 ### Step 8
 While in Dynamics 365, make sure that you add the entity **WorkflowScheduler** to your MDA of choice and/or sitemap.
 
+### Step 9
+Finally, you need to modify the environment variable named "Connection String" on two Azure functions, the ones that end in "WorkflowProcessor" and "WorkflowExecutor". The value that you need to place is the connection string to access your instance of Dynamics 365, since Donostek LLC does not keep or need access to your Dynamics 365. The format for this string is as follows:  _AuthType=ClientSecret;Url=https://yourorg.crm.dynamics.com;ClientId=your-client-id;ClientSecret=your-client-secret_
 
 
