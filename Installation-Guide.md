@@ -1,7 +1,11 @@
 ### Step 1
-Once you provide us with your Dynamics 365 organization ID, we'll enable your organization with the appropriate license and also provide you with a few values specific to your organization for the CLI script to become operational. You can find the organization ID under _Settings, Customizations, Developer Resources_ in Dynamics:
+Once you provide us with your Dynamics 365 organization ID, we'll enable your organization with the appropriate license and also provide you with a few values specific to your organization for the CLI script to become operational. You can find the **organization ID** by following these steps:
+* Open an instance of powerapps (https://make.powerapps.com/)
+* Select the environment where you are installing DScheduler on
+* Click on the gear icon and select **Session details**
+* In the popup dialog that appears, copy **Organization ID**
 
-![image](https://user-images.githubusercontent.com/54570193/158003190-6e7e42b7-6753-48a8-91e5-09b592118fa0.png)
+
 
 ### Step 2
 Edit the installation CLI script (File name: DScheduler_All_Functions.ps1 available here: https://github.com/alozadaDonostek/DScheduler/tree/main/Installation%20Scripts) with your organization-specific information and the parameters provided by **Donostek LLC**. Note: These parameters will **only** work for your organization. You will also need to download all files in the ZIP folder to your local machine.
