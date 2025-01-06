@@ -5,7 +5,7 @@ Once you provide us with your Dynamics 365 organization ID, we'll enable your or
 * Click on the gear icon and select **Session details**
 * In the popup dialog that appears, copy **Organization ID**
 
-
+![GetOrgId](https://github.com/user-attachments/assets/923623a3-318b-4d85-b539-1fad0b33c8ed)
 
 ### Step 2
 Edit the installation CLI script (File name: DScheduler_All_Functions.ps1 available here: https://github.com/alozadaDonostek/DScheduler/tree/main/Installation%20Scripts) with your organization-specific information and the parameters provided by **Donostek LLC**. Note: These parameters will **only** work for your organization. You will also need to download all files in the ZIP folder to your local machine.
@@ -41,6 +41,6 @@ Open the plugin named **WorkflowScheduler**, then add the URL for Azure Function
 While in Dynamics 365, make sure that you add the entity **WorkflowScheduler** to your MDA of choice and/or sitemap.
 
 ### Step 9
-Finally, you need to modify the environment variable named "Connection String" on two Azure functions, the ones that end in "WorkflowProcessor" and "WorkflowExecutor". The value that you need to place is the connection string to access your instance of Dynamics 365, since Donostek LLC does not keep or need access to your Dynamics 365. The format for this string is as follows:  _AuthType=ClientSecret;Url=https://yourorg.crm.dynamics.com;ClientId=your-client-id;ClientSecret=your-client-secret_
+Finally, you need to modify the environment variable named **Connection String** on two Azure functions that end in "WorkflowProcessor" and "WorkflowExecutor". The value you need to replace is the connection string to access your instance of Dynamics 365, since **Donostek LLC** does not keep or need access to your Dynamics 365. The format for this string is as follows:  _AuthType=ClientSecret;Url=https://yourorg.crm.dynamics.com;ClientId=your-client-id;ClientSecret=your-client-secret_
 
 
